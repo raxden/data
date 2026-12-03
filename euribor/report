@@ -1,5 +1,5 @@
 {
-  "current_date": "2026-12-02",
+  "current_date": "2026-11-26",
   "daily_reports": [
     {
       "date": "2026-12-02",
@@ -73,7 +73,7 @@
         },
         {
           "name": "euribor.com.es",
-          "value": 3.351
+          "error": "No se encontró el patrón 'Euríbor hoy' en la página"
         },
         {
           "name": "expansion.com",
