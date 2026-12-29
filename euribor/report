@@ -1,6 +1,31 @@
 {
-  "current_date": "2026-12-24",
+  "current_date": "2026-12-28",
   "daily_reports": [
+    {
+      "date": "2026-12-28",
+      "source": [
+        {
+          "name": "bde.es",
+          "value": 3.369
+        },
+        {
+          "name": "euribor.com.es",
+          "value": 3.369
+        },
+        {
+          "name": "euribor-rates.eu",
+          "value": 3.369
+        },
+        {
+          "name": "helpmycash.com",
+          "value": 3.38
+        },
+        {
+          "name": "expansion.com",
+          "value": 3.352
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "source": [
