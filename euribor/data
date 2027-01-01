@@ -1,7 +1,11 @@
 {
-  "current_date": "2026-12-30",
+  "current_date": "2026-12-31",
   "is_provisional": true,
   "daily_rates": [
+    {
+      "date": "2026-12-31",
+      "value": 3.338
+    },
     {
       "date": "2026-12-30",
       "value": 3.366
